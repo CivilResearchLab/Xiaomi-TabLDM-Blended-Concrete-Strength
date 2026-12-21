@@ -1,0 +1,31 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter & Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Generated outputs & archives
+result/
+result.zip
+v2/
+v2.zip
+comparison_runs/
+
+# Model checkpoints & caches
+*.ckpt
+*.pt
+*.pth
+.cache/
+catboost_info/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
