@@ -1,0 +1,18 @@
+# Core scientific stack (pinned to match publication Colab run)
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# Gradient boosting & explainability
+xgboost==3.4.1
+lightgbm==4.6.0
+catboost==1.2.10
+shap==0.52.0
+
+# Pretrained checkpoint download & Xiaomi-TabLDM (pinned commit)
+huggingface-hub==1.29.0
+git+https://github.com/xiaomi-research/xiaomi-tabldm.git@b8ec5c87b66434d941f701795584d86853fd7f29
